@@ -1,3 +1,10 @@
+assets/motions/
+assets/audio/
+isaacgymenvs/pretrained/
+isaacgymenvs/runs/
+isaacgymenvs/trajectories/
+isaacgymenvs/videos/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
