@@ -81,11 +81,11 @@ ET_TIMEWINDOW = 30
 MIN_TARGET_SPEED = 1.0
 
 # IMU sensor noise density
-# following the parameters of https://github.com/ethz-asl/kalibr
-IMU_ACC_WHITE = 1.86e-03
-IMU_ACC_BIAS = 4.44e-04
-IMU_ORI_WHITE = 1.87e-04
-IMU_ORI_BIAS = 2.66e-05
+# ten times the example parameters of https://github.com/ethz-asl/kalibr
+IMU_ACC_WHITE = 1.86e-03 * 10
+IMU_ACC_BIAS = 4.44e-04 * 10
+IMU_ORI_WHITE = 1.87e-04 * 10
+IMU_ORI_BIAS = 2.66e-05 * 10
 
 class HumanoidSimpleAudio(HumanoidAMPBase):
     class StateInit(Enum):
